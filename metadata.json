@@ -1,0 +1,8 @@
+{
+  "name": "Air Flow Refrigeration Pro",
+  "description": "A high-performance web application for Air Flow Refrigeration, featuring energy calculators, service booking, and interactive system visualizations.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
